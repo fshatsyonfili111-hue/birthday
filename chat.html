@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Birthday Chat ✨</title>
+    <link rel="stylesheet" href="chat.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:wght@300;400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cinematic Background -->
+    <div class="chat-bg">
+        <div class="stars"></div>
+        <div class="floating-hearts"></div>
+    </div>
+    
+    <!-- Chat Container -->
+    <div class="chat-container">
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <div class="chat-title">💬 Birthday Chat 🎉</div>
+                <div class="chat-subtitle">Real-time conversation</div>
+            </div>
+            <button class="back-btn" onclick="goBack()">← Back to Celebration</button>
+        </div>
+        
+        <!-- User Selection (First Time Only) -->
+        <div class="user-selection" id="userSelection">
+            <div class="selection-content">
+                <h2>Who are you? 🎭</h2>
+                <div class="user-buttons">
+                    <button class="user-btn birthday-girl-btn" onclick="selectUser('birthday-girl')">
+                        👑 Birthday Queen 👑
+                    </button>
+                    <button class="user-btn best-friend-btn" onclick="selectUser('best-friend')">
+                        💖 Best Friend 💖
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Chat Messages Area -->
+        <div class="messages-container" id="messagesContainer">
+            <div class="messages" id="messages">
+                <div class="system-message">
+                    🎂 Welcome to your special birthday chat! 🎂
+                </div>
+            </div>
+        </div>
+        
+        <!-- Chat Input -->
+        <div class="chat-input-container">
+            <div class="input-wrapper">
+                <input type="text" id="messageInput" placeholder="Type your birthday message..." maxlength="500">
+                <button id="sendBtn" onclick="sendMessage()">
+                    <span class="send-icon">✨</span>
+                </button>
+            </div>
+            <div class="typing-indicator" id="typingIndicator">
+                <span class="typing-text"></span>
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Connection Status -->
+        <div class="connection-status" id="connectionStatus">
+            <div class="status-indicator"></div>
+            <span class="status-text">Connecting...</span>
+        </div>
+    </div>
+    
+    <!-- Emoji Picker -->
+    <div class="emoji-picker" id="emojiPicker">
+        <div class="emoji-grid">
+            <span class="emoji" onclick="addEmoji('🎂')">🎂</span>
+            <span class="emoji" onclick="addEmoji('🎉')">🎉</span>
+            <span class="emoji" onclick="addEmoji('🎁')">🎁</span>
+            <span class="emoji" onclick="addEmoji('💖')">💖</span>
+            <span class="emoji" onclick="addEmoji('✨')">✨</span>
+            <span class="emoji" onclick="addEmoji('🌟')">🌟</span>
+            <span class="emoji" onclick="addEmoji('👑')">👑</span>
+            <span class="emoji" onclick="addEmoji('💎')">💎</span>
+            <span class="emoji" onclick="addEmoji('🥳')">🥳</span>
+            <span class="emoji" onclick="addEmoji('😍')">😍</span>
+            <span class="emoji" onclick="addEmoji('🤗')">🤗</span>
+            <span class="emoji" onclick="addEmoji('💕')">💕</span>
+        </div>
+    </div>
+    
+    <!-- Magic Effects -->
+    <div class="magic-particles" id="magicParticles"></div>
+    
+    <script src="chat.js"></script>
+</body>
+</html>

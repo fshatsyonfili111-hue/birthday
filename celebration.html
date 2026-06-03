@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Your Magical Birthday ✨</title>
+    <link rel="stylesheet" href="celebration.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:wght@300;400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cinematic Background -->
+    <div class="cinematic-scene">
+        <div class="galaxy-bg"></div>
+        <div class="light-rays"></div>
+        <div class="particle-system"></div>
+    </div>
+    
+    <!-- Main Celebration Content -->
+    <div class="celebration-container">
+        <!-- Hero Image Section -->
+        <div class="hero-image-container">
+            <div class="image-frame">
+                <div class="frame-glow"></div>
+                <div class="image-placeholder">
+                    <!-- Replace friend-photo.jpg with her actual image -->
+                    <img src="friend-photo.jpg" alt="Beautiful Friend" class="hero-image" onload="this.style.display='block'; this.nextElementSibling.style.display='none'" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                    <div class="placeholder-content">
+                        <div class="placeholder-icon">👑</div>
+                        <p>Add Her Beautiful Photo Here<br><small>Replace 'friend-photo.jpg' with her image file</small></p>
+                    </div>
+                </div>
+                <div class="rotating-diamonds">
+                    <div class="diamond-orbit orbit-1">
+                        <div class="diamond">💎</div>
+                    </div>
+                    <div class="diamond-orbit orbit-2">
+                        <div class="diamond">💎</div>
+                    </div>
+                    <div class="diamond-orbit orbit-3">
+                        <div class="diamond">💎</div>
+                    </div>
+                </div>
+                <div class="floating-rings">
+                    <div class="ring ring-1">💍</div>
+                    <div class="ring ring-2">💍</div>
+                    <div class="ring ring-3">💍</div>
+                    <div class="ring ring-4">💍</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Birthday Message Section -->
+        <div class="message-section">
+            <div class="cinematic-title">
+                <div class="title-word word-1">QUEEN</div>
+                <div class="title-word word-2">OF</div>
+                <div class="title-word word-3">THE</div>
+                <div class="title-word word-4">DAY</div>
+            </div>
+            
+            <div class="birthday-message">
+                <p class="message-line line-1">Today the stars align to celebrate</p>
+                <p class="message-line line-2">the most precious gem in my life</p>
+                <p class="message-line line-3">Happy Birthday, Beautiful Soul ✨</p>
+            </div>
+            
+            <div class="interactive-elements">
+                <button class="magic-button" onclick="createMagic()">
+                    <span>✨ Cast Birthday Magic ✨</span>
+                </button>
+                
+                <button class="surprise-button" onclick="showSurprise()">
+                    <span>🎁 Reveal Surprise 🎁</span>
+                </button>
+                
+                <button class="chat-button" onclick="openChat()">
+                    <span>💬 Birthday Chat 💬</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Floating Luxury Elements -->
+        <div class="luxury-elements">
+            <div class="crown crown-1">👑</div>
+            <div class="crown crown-2">👑</div>
+            <div class="sparkle sparkle-1">✨</div>
+            <div class="sparkle sparkle-2">✨</div>
+            <div class="sparkle sparkle-3">✨</div>
+            <div class="sparkle sparkle-4">✨</div>
+            <div class="sparkle sparkle-5">✨</div>
+        </div>
+    </div>
+    
+    <!-- Magic Effects Overlay -->
+    <div class="magic-overlay" id="magicOverlay">
+        <div class="magic-content">
+            <div class="magic-circle">
+                <div class="inner-circle">
+                    <div class="magic-text">Your wishes are coming true...</div>
+                </div>
+            </div>
+            <div class="magic-particles"></div>
+        </div>
+    </div>
+    
+    <!-- Surprise Modal -->
+    <div class="surprise-modal" id="surpriseModal">
+        <div class="modal-content">
+            <div class="surprise-title">🎊 Special Birthday Surprise 🎊</div>
+            <div class="surprise-text">
+                <p>You are not just a year older,</p>
+                <p>You are a year more magnificent!</p>
+                <p>Like a diamond, you shine brighter with every passing moment.</p>
+                <p>May this new chapter of your life be filled with</p>
+                <p>endless sparkle, love, and magical moments! ✨</p>
+            </div>
+            <button class="close-surprise" onclick="closeSurprise()">Close</button>
+        </div>
+        <div class="modal-diamonds">
+            <div class="modal-diamond">💎</div>
+            <div class="modal-diamond">💎</div>
+            <div class="modal-diamond">💎</div>
+            <div class="modal-diamond">💎</div>
+            <div class="modal-diamond">💎</div>
+        </div>
+    </div>
+    
+    <!-- Back Button -->
+    <button class="back-button" onclick="goBack()">
+        ← Back to Landing
+    </button>
+    
+    <script src="celebration.js"></script>
+</body>
+</html>

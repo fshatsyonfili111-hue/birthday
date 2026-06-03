@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📊 Birthday Responses Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:wght@300;400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background -->
+    <div class="admin-bg">
+        <div class="stars"></div>
+    </div>
+    
+    <!-- Admin Dashboard -->
+    <div class="admin-container">
+        <div class="admin-header">
+            <h1>📊 Birthday Responses Dashboard</h1>
+            <p class="admin-subtitle">View her answers in real-time ✨</p>
+        </div>
+        
+        <!-- Responses Display -->
+        <div class="responses-section">
+            <div class="no-responses" id="noResponses">
+                <div class="waiting-icon">⏳</div>
+                <h2>Waiting for responses...</h2>
+                <p>The responses will appear here automatically when she answers the questions!</p>
+                <button class="refresh-btn" onclick="checkForResponses()">🔄 Check Now</button>
+            </div>
+            
+            <div class="responses-content" id="responsesContent" style="display: none;">
+                <div class="response-card">
+                    <div class="response-header">
+                        <h3>💫 What makes today special for her:</h3>
+                        <div class="timestamp" id="timestamp1"></div>
+                    </div>
+                    <div class="response-text" id="response1">
+                        <p>Loading...</p>
+                    </div>
+                </div>
+                
+                <div class="response-card">
+                    <div class="response-header">
+                        <h3>🌟 Challenge she conquered this year:</h3>
+                        <div class="timestamp" id="timestamp2"></div>
+                    </div>
+                    <div class="response-text" id="response2">
+                        <p>Loading...</p>
+                    </div>
+                </div>
+                
+                <div class="response-card celebration-card">
+                    <div class="response-header">
+                        <h3>🎉 Ready for celebration:</h3>
+                    </div>
+                    <div class="response-text" id="celebrationResponse">
+                        <p>Waiting for final answer...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="admin-actions">
+            <button class="action-btn export-btn" onclick="exportResponses()">
+                📄 Export Responses
+            </button>
+            <button class="action-btn chat-btn" onclick="openChat()">
+                💬 Join Birthday Chat
+            </button>
+            <button class="action-btn celebration-btn" onclick="goToCelebration()">
+                🎂 View Celebration Page
+            </button>
+        </div>
+        
+        <!-- Connection Status -->
+        <div class="connection-info">
+            <div class="connection-status" id="connectionStatus">
+                <div class="status-dot"></div>
+                <span>Auto-refreshing every 3 seconds</span>
+            </div>
+            <div class="last-check" id="lastCheck">
+                Last checked: <span id="lastCheckTime">Never</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Export Modal -->
+    <div class="export-modal" id="exportModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>📄 Export Responses</h2>
+                <button class="close-btn" onclick="closeExportModal()">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="export-options">
+                    <button class="export-option" onclick="exportAsText()">
+                        📝 Text Format
+                    </button>
+                    <button class="export-option" onclick="exportAsJSON()">
+                        🔧 JSON Format
+                    </button>
+                    <button class="export-option" onclick="copyToClipboard()">
+                        📋 Copy to Clipboard
+                    </button>
+                </div>
+                <div class="export-preview">
+                    <textarea id="exportPreview" readonly placeholder="Export preview will appear here..."></textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="admin.js"></script>
+</body>
+</html>
